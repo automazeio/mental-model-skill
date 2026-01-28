@@ -1,6 +1,6 @@
 # Mental Model Skill
 
-A Factory skill that maintains a living mental model of your codebase.
+An Agent skill that maintains a living mental model of your codebase.
 
 ## What it does
 
@@ -20,7 +20,10 @@ This skill automatically manages a `mental-model.md` file in your project root t
 
 ## Usage
 
-Simply include this skill in your Factory setup. It activates automatically when working on codebases, ensuring you (and the AI) always have up-to-date context about the project structure.
+Simply copy this skill to your `~/.claude/skills`, `~/.factory/skills`, or other coding agent skills directory. It activates automatically when working on codebases, ensuring you (and the AI) always have up-to-date context about the project structure.
+
+> [!TIP]
+> Not sure how to install skills? Just give this URL to your agent and tell it to install it for you.
 
 ## License
 
@@ -28,4 +31,4 @@ Apache-2.0
 
 ## Author
 
-Ran Aroussi ([@ranaroussi](https://github.com/ranaroussi))
+Ran Aroussi @ Automaze.io
